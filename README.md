@@ -250,4 +250,13 @@ POST /api/risk/analyze
 * ⚙️ Dynamic rule configuration
 * 🎙️ Voice-enabled financial assistant
 
--
+
+---
+
+## 👥 Contributors
+
+This project was collaboratively developed by:
+
+- **Aryan Gupta**
+- **Harsh Bhushan**
+
